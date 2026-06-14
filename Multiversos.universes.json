@@ -1,0 +1,36 @@
+[{
+  "_id": 101,
+  "name": "Marvel",
+  "type": "HQs/Filmes",
+  "origin": "Marvel Comics"
+},
+{
+  "_id": 102,
+  "name": "DC",
+  "type": "HQs/Filmes",
+  "origin": "DC Comics"
+},
+{
+  "_id": 103,
+  "name": "Star Wars",
+  "type": "Filmes/Séries",
+  "origin": "Lucasfilm"
+},
+{
+  "_id": 104,
+  "name": "Dragon Ball",
+  "type": "Animes/Mangás",
+  "origin": "Toei Animation"
+},
+{
+  "_id": 105,
+  "name": "Legend Of Zelda",
+  "type": "Games",
+  "origin": "Nintendo"
+},
+{
+  "_id": 106,
+  "name": "The Last Of Us",
+  "type": "Games/Séries",
+  "origin": "Naughty Dog"
+}]

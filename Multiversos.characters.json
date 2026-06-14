@@ -1,0 +1,58 @@
+[{
+  "_id": 1,
+  "name": "Tony Stark",
+  "powerLevel": 95,
+  "debut_year": 1963,
+  "universe_id": 101,
+  "species_id": 201,
+  "equipment_ids": [],
+  "movie_ids": [
+    401
+  ]
+},
+{
+  "_id": 2,
+  "name": "Darth Vader",
+  "powerLevel": 88,
+  "debut_year": 1977,
+  "universe_id": 103,
+  "species_id": 201,
+  "equipment_ids": [],
+  "movie_ids": [
+    402
+  ]
+},
+{
+  "_id": 11,
+  "name": "Son Goku",
+  "powerLevel": 9001,
+  "debut_year": 1984,
+  "universe_id": 104,
+  "species_id": 202,
+  "equipment_ids": [],
+  "movie_ids": [
+    403
+  ]
+},
+{
+  "_id": 13,
+  "name": "Link",
+  "powerLevel": 82,
+  "debut_year": 1986,
+  "universe_id": 105,
+  "species_id": 203,
+  "equipment_ids": [],
+  "movie_ids": []
+},
+{
+  "_id": 19,
+  "name": "Thanos",
+  "powerLevel": 99,
+  "debut_year": 1973,
+  "universe_id": 101,
+  "species_id": 204,
+  "equipment_ids": [],
+  "movie_ids": [
+    401
+  ]
+}]

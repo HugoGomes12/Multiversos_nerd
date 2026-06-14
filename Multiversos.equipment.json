@@ -1,0 +1,25 @@
+[{
+  "_id": 301,
+  "name": "Armor",
+  "type": "Defesa/Traje"
+},
+{
+  "_id": 302,
+  "name": "Lightsaber",
+  "type": "Arma"
+},
+{
+  "_id": 303,
+  "name": "Master Sword",
+  "type": "Arma"
+},
+{
+  "_id": 304,
+  "name": "Infinity Gauntlet",
+  "type": "Artefato"
+},
+{
+  "_id": 305,
+  "name": "Chakra Cloak",
+  "type": "Energia"
+}]

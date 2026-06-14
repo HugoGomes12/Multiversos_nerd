@@ -1,0 +1,25 @@
+[{
+  "_id": 201,
+  "name": "Human",
+  "description": "Humanos comuns da Terra ou de outros planetas"
+},
+{
+  "_id": 202,
+  "name": "Saiyan",
+  "description": "Guerreiros alienígenas com cauda de macaco"
+},
+{
+  "_id": 203,
+  "name": "Hylian",
+  "description": "Raça humana com orelhas pontudas de Hyrule"
+},
+{
+  "_id": 204,
+  "name": "Titan",
+  "description": "Seres extremamente poderosos e antigos do cosmos"
+},
+{
+  "_id": 205,
+  "name": "Cybertronian",
+  "description": "Robôs alienígenas sencientes que se transformam"
+}]
